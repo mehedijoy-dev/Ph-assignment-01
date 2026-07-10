@@ -358,3 +358,154 @@ body {
 .btn-contact:hover {
   background: #f1f5f9;
 }
+
+/* ==========================================================================
+   AI CHALLENGE: INTERACTIVE FAQ SECTION (SAFE COLORFUL EDITION)
+   ========================================================================== */
+.faq-section {
+  max-width: 1280px;
+  margin: 100px auto;
+  padding: 0 60px;
+  font-family: "Inter", sans-serif;
+}
+
+.faq-title {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.faq-title h2 {
+  font-size: 42px;
+  font-weight: 800;
+  /* Shikhano text color pattern matching devconf theme */
+  color: #2952f5;
+  margin-bottom: 12px;
+}
+
+.faq-title p {
+  font-size: 16px;
+  color: #64748b;
+}
+
+/* FAQ GRID LAYOUT */
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* LEFT COLUMN: COLORFUL SUPPORT BOX */
+.faq-support-box {
+  background: #eef2ff; /* Light premium Indigo background */
+  border: 1px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 40px 32px;
+  text-align: left;
+}
+
+.support-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  background: #ffffff;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.faq-support-box h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin-bottom: 12px;
+}
+
+.faq-support-box p {
+  font-size: 14px;
+  color: #4338ca;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.btn-support {
+  background: #2952f5;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-support:hover {
+  background: #1d40d6;
+}
+
+/* RIGHT COLUMN: ACCORDION */
+.faq-accordion-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* Normal hover layout without transition */
+.faq-item:hover {
+  border-color: #2952f5;
+  background: #f8fafc;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-question h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Hover-e direct text color change */
+.faq-item:hover .faq-question h4 {
+  color: #2952f5;
+}
+
+.faq-toggle-icon {
+  font-size: 18px;
+  color: #2952f5;
+  font-weight: 600;
+  background: #eff6ff;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.faq-item:hover .faq-toggle-icon {
+  background: #2952f5;
+  color: #ffffff;
+}
+
+.faq-answer {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+  border-top: 1px dashed #e5e7eb;
+  padding-top: 12px;
+}
