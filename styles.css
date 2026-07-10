@@ -121,31 +121,28 @@ body {
 
 .speakers {
   max-width: 1280px;
-  margin: 120px auto;
+  margin: 80px auto;
   padding: 0 60px;
 }
 
 .section-title {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 56px;
 }
 
 .section-title h2 {
   font-size: 48px;
   font-weight: 800;
   color: #111827;
-  margin-bottom: 16px;
-}
-
-.section-title p {
-  font-size: 18px;
-  color: #6b7280;
+  margin: 0;
 }
 
 .speaker-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
+
+  row-gap: 48px;
+  column-gap: 32px;
 }
 
 .speaker-card {
@@ -183,4 +180,181 @@ body {
   font-size: 15px;
   color: #6b7280;
   line-height: 1.6;
+}
+
+/* ==========================================================================
+   PRICING SECTION STYLES (Equal Height & Linear Alignment)
+   ========================================================================== */
+
+.pricing-section {
+  max-width: 1280px;
+  margin: 100px auto;
+  padding: 0 60px;
+  font-family: "Inter", sans-serif;
+}
+
+.pricing-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.pricing-title h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.pricing-title p {
+  font-size: 16px;
+  color: #64748b;
+}
+
+/* CARDS CONTAINER (Grid alignment with automatic stretch) */
+.pricing-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch; /* Eiti nishchit kore shob card-er height absolute soman */
+}
+
+/* PRICING CARD BASE DESIGN */
+.pricing-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Pro / Featured Card (Size ekdom ekoi line up-e ache, scale bad deya hoyeche) */
+.pricing-card.featured {
+  background: #0b1329;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Team Card styling (Soft gray background card) */
+.pricing-card:last-child {
+  background: #f8fafc;
+}
+
+.card-tier {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.featured .card-tier {
+  color: #3b82f6;
+}
+
+.price {
+  font-size: 44px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.featured .price {
+  color: #ffffff;
+}
+
+.price-period {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-top: 8px;
+  display: block;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 24px 0;
+}
+
+.featured .divider {
+  border-top: 1px solid #1e293b;
+}
+
+/* FEATURE LIST ALIGNMENTS */
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  flex-grow: 1; /* Shob card-er button ke bottom line-e perfectly parallel kore */
+}
+
+.features li {
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 14px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.features li::before {
+  content: "•";
+  color: #2952f5;
+  font-weight: bold;
+  font-size: 18px;
+  position: absolute;
+  left: 0;
+  top: -3px;
+}
+
+.featured .features li {
+  color: #cbd5e1;
+}
+
+.featured .features li::before {
+  color: #3b82f6;
+}
+
+/* BUTTONS */
+.btn-card {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #2952f5;
+  color: #2952f5;
+}
+
+.btn-outline:hover {
+  background: #eff6ff;
+}
+
+.btn-filled {
+  background: #2952f5;
+  color: #ffffff;
+}
+
+.btn-filled:hover {
+  background: #1d40d6;
+}
+
+.btn-contact {
+  background: transparent;
+  border: 1px solid #111827;
+  color: #111827;
+}
+
+.btn-contact:hover {
+  background: #f1f5f9;
 }
