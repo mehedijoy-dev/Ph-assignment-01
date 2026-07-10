@@ -61,3 +61,60 @@ body {
 .register-btn:hover {
   background-color: #1d4ed8;
 }
+
+.hero {
+  height: 786px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("./assets/banner.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-overlay {
+  width: 900px;
+  text-align: center;
+  color: white;
+
+  margin-top: 90px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero h1 em {
+  font-style: italic;
+}
+
+.hero p {
+  width: 650px;
+  margin: 25px auto 90px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #e3e4e6;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 20px 40px;
+  background: #2952f5;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 255px;
+}
+
+.hero-btn:hover {
+  background: #1d4ed8;
+}
