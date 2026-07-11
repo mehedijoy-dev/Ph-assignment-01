@@ -1,4 +1,3 @@
-/* Google Font */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 * {
@@ -159,6 +158,12 @@ body {
   display: block;
 }
 
+.speaker-card:hover {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid #355cff;
+  cursor: pointer;
+}
+
 .track {
   display: inline-block;
   margin: 22px 24px 10px;
@@ -181,10 +186,6 @@ body {
   color: #6b7280;
   line-height: 1.6;
 }
-
-/* ==========================================================================
-   PRICING SECTION STYLES (Equal Height & Linear Alignment)
-   ========================================================================== */
 
 .pricing-section {
   max-width: 1280px;
@@ -210,15 +211,13 @@ body {
   color: #64748b;
 }
 
-/* CARDS CONTAINER (Grid alignment with automatic stretch) */
 .pricing-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-  align-items: stretch; /* Eiti nishchit kore shob card-er height absolute soman */
+  align-items: stretch;
 }
 
-/* PRICING CARD BASE DESIGN */
 .pricing-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
@@ -229,7 +228,6 @@ body {
   height: 100%;
 }
 
-/* Pro / Featured Card (Size ekdom ekoi line up-e ache, scale bad deya hoyeche) */
 .pricing-card.featured {
   background: #0b1329;
   color: #ffffff;
@@ -237,9 +235,13 @@ body {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 
-/* Team Card styling (Soft gray background card) */
 .pricing-card:last-child {
   background: #f8fafc;
+}
+
+.pricing-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid #355cff;
 }
 
 .card-tier {
@@ -284,12 +286,11 @@ body {
   border-top: 1px solid #1e293b;
 }
 
-/* FEATURE LIST ALIGNMENTS */
 .features {
   list-style: none;
   padding: 0;
   margin: 0 0 32px 0;
-  flex-grow: 1; /* Shob card-er button ke bottom line-e perfectly parallel kore */
+  flex-grow: 1;
 }
 
 .features li {
@@ -318,7 +319,6 @@ body {
   color: #3b82f6;
 }
 
-/* BUTTONS */
 .btn-card {
   width: 100%;
   padding: 12px;
@@ -359,9 +359,6 @@ body {
   background: #f1f5f9;
 }
 
-/* ==========================================================================
-   AI CHALLENGE: INTERACTIVE FAQ SECTION (SAFE COLORFUL EDITION)
-   ========================================================================== */
 .faq-section {
   max-width: 1280px;
   margin: 100px auto;
@@ -377,7 +374,6 @@ body {
 .faq-title h2 {
   font-size: 42px;
   font-weight: 800;
-  /* Shikhano text color pattern matching devconf theme */
   color: #2952f5;
   margin-bottom: 12px;
 }
@@ -387,7 +383,6 @@ body {
   color: #64748b;
 }
 
-/* FAQ GRID LAYOUT */
 .faq-grid {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -395,9 +390,8 @@ body {
   align-items: start;
 }
 
-/* LEFT COLUMN: COLORFUL SUPPORT BOX */
 .faq-support-box {
-  background: #eef2ff; /* Light premium Indigo background */
+  background: #eef2ff;
   border: 1px solid #c7d2fe;
   border-radius: 16px;
   padding: 40px 32px;
@@ -445,7 +439,6 @@ body {
   background: #1d40d6;
 }
 
-/* RIGHT COLUMN: ACCORDION */
 .faq-accordion-container {
   display: flex;
   flex-direction: column;
@@ -459,7 +452,6 @@ body {
   padding: 24px;
 }
 
-/* Normal hover layout without transition */
 .faq-item:hover {
   border-color: #2952f5;
   background: #f8fafc;
@@ -478,7 +470,6 @@ body {
   color: #111827;
 }
 
-/* Hover-e direct text color change */
 .faq-item:hover .faq-question h4 {
   color: #2952f5;
 }
@@ -508,4 +499,76 @@ body {
   line-height: 1.6;
   border-top: 1px dashed #e5e7eb;
   padding-top: 12px;
+}
+
+.site-footer {
+  background: #0f172a;
+  padding: 40px 0 25px;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo-img {
+  width: 110px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer-socials a:hover {
+  color: #355cff;
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copyright-text {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.footer-policies {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-policies a {
+  text-decoration: none;
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.footer-policies a:hover {
+  color: #355cff;
 }
